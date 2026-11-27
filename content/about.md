@@ -45,6 +45,11 @@ Esse blog é onde eu documento meus projetos e escrevo sobre o que ando estudand
 
 ## Experiência
 
+![fachada do escritório da INOVA Fibra](/img/inova.png)
+**Analista de saúde do serviço e suporte | INOVA Fibra** *(atual)*
+
+Acompanho a saúde da rede e dos serviços do provedor: monitoro disponibilidade e desempenho, identifico incidentes antes que virem chamado e dou suporte na investigação e resolução dos problemas que afetam os clientes.
+
 ![fachada do escritório da IRED internet em Maringá, PR](/img/ired.png)
 **Analista de suporte | IRED Internet**
 
