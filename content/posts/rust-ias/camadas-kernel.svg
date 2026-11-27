@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 404" width="100%" role="img" aria-labelledby="kern-titulo kern-desc" style="max-width:780px;font-family:inherit">
+<title id="kern-titulo">Camadas entre um driver em Rust e o kernel em C</title>
+<desc id="kern-desc">De cima para baixo: o driver em Rust, escrito só com código seguro; as abstrações do crate kernel, onde o unsafe fica concentrado e cada bloco é justificado com um comentário SAFETY; os bindings gerados pelo bindgen, com as declarações extern C das funções do kernel; e por fim o kernel em C, com suas APIs, structs e macros.</desc>
+<style>
+.hdr{fill:var(--secondary,#6c6c6c);font-size:11px;font-weight:700;letter-spacing:.08em}
+.b{fill:var(--primary,#1e1e1e);font-size:15px;font-weight:700}
+.t{fill:var(--primary,#1e1e1e);font-size:13px}
+.s{fill:var(--secondary,#6c6c6c);font-size:12px}
+.box{fill:var(--entry,#fff);stroke:var(--tertiary,#d6d6d6);stroke-width:1.5}
+.hl{fill:var(--accent-soft,#f5f5f5);stroke:var(--accent,#6c6c6c);stroke-width:1.5}
+.arr{stroke:var(--secondary,#6c6c6c);stroke-width:1.5}
+.brk{stroke:var(--secondary,#6c6c6c);stroke-width:1.5;fill:none}
+.head{fill:var(--secondary,#6c6c6c)}
+</style>
+<defs><marker id="seta-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text x="300" y="14" text-anchor="middle" class="hdr">CAMADA</text>
+<text x="680" y="14" text-anchor="middle" class="hdr">GARANTIAS</text>
+
+<rect class="hl" x="40" y="30" width="520" height="70" rx="8"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="300" y="56" class="b">Driver em Rust</tspan><tspan x="300" y="76" class="t">só código safe, o compilador checa tudo</tspan></text>
+<line class="arr" x1="300" y1="102" x2="300" y2="124" marker-end="url(#seta-k)"/>
+
+<rect class="box" x="40" y="128" width="520" height="70" rx="8"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="300" y="154" class="b">Abstrações do crate kernel</tspan><tspan x="300" y="174" class="t">o unsafe fica aqui, cada bloco justificado com // SAFETY:</tspan></text>
+<line class="arr" x1="300" y1="200" x2="300" y2="222" marker-end="url(#seta-k)"/>
+
+<rect class="box" x="40" y="226" width="520" height="70" rx="8"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="300" y="252" class="b">Bindings gerados pelo bindgen</tspan><tspan x="300" y="272" class="t">declarações extern "C" das funções e structs do kernel</tspan></text>
+<line class="arr" x1="300" y1="298" x2="300" y2="320" marker-end="url(#seta-k)"/>
+
+<rect class="box" x="40" y="324" width="520" height="70" rx="8"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="300" y="350" class="b">Kernel em C</tspan><tspan x="300" y="370" class="t">APIs, structs e macros de sempre</tspan></text>
+
+<path class="brk" d="M585,32 h12 v66 h-12"/>
+<text dominant-baseline="middle" text-anchor="start"><tspan x="610" y="56" class="b">safe</tspan><tspan x="610" y="76" class="s">erro de memória não compila</tspan></text>
+
+<path class="brk" d="M585,130 h12 v164 h-12"/>
+<text dominant-baseline="middle" text-anchor="start"><tspan x="610" y="196" class="b">unsafe</tspan><tspan x="610" y="216" class="s">o programador garante</tspan><tspan x="610" y="232" class="s">o que o compilador não vê</tspan></text>
+
+<path class="brk" d="M585,326 h12 v66 h-12"/>
+<text dominant-baseline="middle" text-anchor="start"><tspan x="610" y="350" class="b">C</tspan><tspan x="610" y="370" class="s">sem checagem nenhuma</tspan></text>
+</svg>
