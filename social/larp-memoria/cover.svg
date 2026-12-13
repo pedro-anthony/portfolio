@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1f1f2b"/>
+    <stop offset="1" stop-color="#2a2738"/>
+  </linearGradient>
+  <marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6e6878"/>
+  </marker>
+  <marker id="seta-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#ca7a85"/>
+  </marker>
+</defs>
+
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g font-family="'DejaVu Sans Mono', monospace" font-size="16" fill="#b2a5b7" fill-opacity=".09">
+<text x="24" y="30.0">39 0C 8C 7D 72 47 34 2C D8 10 0F 2F 6F 77 0D 65 D6 70 E5 8E 03 51 D8 AE 8E 4F 6E AC 34 2F C2 31 B7 B0 87 16 EB 3F C1 28</text>
+<text x="24" y="59.5">96 B9 62 23 17 74 94 28 77 33 C2 8E E8 BA 53 BD B5 6B 88 24 57 7D 53 EC C2 8A 70 A6 1C 75 10 A1 CD 89 21 6C A1 6C FF CA</text>
+<text x="24" y="89.0">EA 49 87 47 7E 86 DB CC B9 70 46 FC 2E 18 38 4E 51 D8 20 C5 C3 EF 80 05 3A 88 AE 39 96 DE 50 E8 01 86 5B 36 98 65 4E BF</text>
+<text x="24" y="118.5">52 00 A5 FA 09 39 B9 9D 7A 1D 7B 28 2B F8 23 40 41 F3 54 87 D8 6C 66 9F CC BF E0 E7 3D 7E 73 20 AD 0A 75 70 03 24 1E 75</text>
+<text x="24" y="148.0">22 10 A9 24 79 8E F8 6D 43 F2 7C F2 D0 61 30 31 DC B5 D8 D2 EF 1B 32 1F CE AD 37 7F 62 61 E5 47 D8 5D 8E EC 7F 26 E2 32</text>
+<text x="24" y="177.5">19 07 2F 79 55 D0 F8 F6 6D CD 1E 54 C2 01 C7 87 E8 92 D8 F9 4F 61 97 6F 1D 1F A0 1D 19 F4 50 1D 29 5F 23 22 78 CE 3D 7E</text>
+<text x="24" y="207.0">14 29 D6 A1 85 68 A0 7A 87 CA 43 99 EA A1 25 04 EA 33 25 6D 87 43 B2 23 7D BD 91 50 E0 9A 04 99 35 44 87 3B 36 4F 8B 90</text>
+<text x="24" y="236.5">6B AF 68 87 FA 80 1A 2F D8 8D 16 01 AA 42 86 52 E2 DA 04 39 26 4C 12 BD 4B DC 41 15 9D BA 14 B7 6B 7F 34 B5 D0 4F 79 53</text>
+<text x="24" y="266.0">5A D3 0C 5B AA D2 7F 88 51 37 C3 13 F0 71 66 EB B3 9C 74 72 0C 62 CC A8 8E 23 8E B3 CC A9 0E 3B 85 5B 87 13 37 DE B0 A0</text>
+<text x="24" y="295.5">DF 3B C5 61 82 16 DF 00 64 BA DC 23 A9 A0 3F 99 9E D1 A7 CE 97 41 62 D7 C2 59 9A CF 00 9B 92 6B DC A4 EE E2 E2 6D F2 56</text>
+<text x="24" y="325.0">2B 91 AB 2F 78 9E 73 65 4B 0C 17 7D F3 25 E9 D4 63 C4 FD CC 7C 4B 02 36 D9 70 5A ED 19 7F 3E E9 44 ED A2 E2 DA E4 51 F3</text>
+<text x="24" y="354.5">E6 84 7E 8D F8 7A 8C E1 27 92 78 8B AB A3 29 46 4D 76 C4 4E 6D 20 D4 D0 A9 EE D4 1F 69 D7 C7 0A C2 F4 03 B4 98 C7 D6 70</text>
+<text x="24" y="384.0">F9 70 8B DF F8 0E C7 AC CF 54 EF 41 0D C9 0D 2A DB 45 EC 5D 19 85 C2 A7 6C E8 A7 AC C2 8E D7 81 29 F0 09 1A B3 72 23 14</text>
+<text x="24" y="413.5">0F 7E 66 0A 4E 7A 40 F2 3A 6F EE 83 BC 55 3A 53 9F 37 0D 9F C0 CB 65 26 7C 34 9A 3D 15 B1 DB BD 23 AE 06 D7 FA 36 DD B9</text>
+<text x="24" y="443.0">EB 4E DE 5A 8A F7 EE DF 89 A5 7D 2C 8E E6 7C ED C2 AC 0E FD A6 5D F9 6C B5 84 AE 8F 8D 05 61 2B 7B D0 FA 7B F3 FB E5 08</text>
+<text x="24" y="472.5">2F 96 71 CF 7C 9C BC F2 B0 D9 A9 B4 E8 8A 9C 80 76 3D 62 A1 3D 5E 62 6E F7 8D 90 33 63 97 74 B8 5B 9A 07 40 8C 17 1B 95</text>
+<text x="24" y="502.0">40 FB 34 06 91 F0 F5 E1 AE 5E 1A 81 F4 3A 21 CD FB 25 1B 4D 4C 9B 2B 7F 3C D5 73 C2 E6 E2 98 DB 9C 1E 32 6A 6C 87 29 50</text>
+<text x="24" y="531.5">7A 58 26 50 01 D1 E6 F0 95 10 76 93 90 E8 24 77 87 65 D9 3A 73 4C 88 48 24 1E 54 9D 93 E0 3F EF 9B CE 8B FC E0 29 14 DD</text>
+<text x="24" y="561.0">A5 80 0D 2E 75 0A 89 14 59 F0 E2 8E 5C DF FB 2E F0 B2 D1 AA A4 35 52 A8 D2 FD 93 CD 12 E8 2D A1 81 A5 3B CE 00 EC D3 1B</text>
+<text x="24" y="590.5">60 B9 FF E2 1A 68 88 43 93 E0 F8 3E 0E 7A 51 9F 07 D0 2F 73 3A EC 3C 4E FF 95 8B D4 F7 F1 7C E9 4A C4 61 45 23 8D D4 AE</text>
+<text x="24" y="620.0">88 01 90 98 FA 4C E4 F7 B0 AA C1 E9 A4 60 7A C4 77 D2 16 A2 F2 C3 C5 4D FD 12 40 A9 33 E1 33 E9 07 49 D1 4F 26 F0 87 AD</text>
+<text x="24" y="649.5">CB 29 A8 C2 A2 F9 12 23 78 93 74 2E DE 32 33 E3 55 99 0E 17 A6 1C 96 B7 BF DC 4A 7D D2 5C 57 59 28 C3 7B FE 49 76 EC 82</text>
+</g>
+
+<!-- páginas físicas -->
+<rect x="136" y="198" width="224" height="224" rx="14"
+      fill="#24222f" stroke="#b2a5b7" stroke-width="6"/>
+<rect x="160" y="222" width="38" height="38" rx="5" fill="#b2a5b7" fill-opacity=".75"/>
+<rect x="206" y="222" width="38" height="38" rx="5" fill="#b2a5b7" fill-opacity=".75"/>
+<rect x="252" y="222" width="38" height="38" rx="5" fill="#b2a5b7" fill-opacity=".75"/>
+<rect x="299.5" y="223.5" width="35" height="35" rx="5" fill="none" stroke="#6e6878" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="161.5" y="269.5" width="35" height="35" rx="5" fill="none" stroke="#6e6878" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="207.5" y="269.5" width="35" height="35" rx="5" fill="none" stroke="#6e6878" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="252" y="268" width="38" height="38" rx="5" fill="#b2a5b7" fill-opacity=".75"/>
+<rect x="298" y="268" width="38" height="38" rx="5" fill="#b2a5b7" fill-opacity=".75"/>
+<rect x="160" y="314" width="38" height="38" rx="5" fill="#b2a5b7" fill-opacity=".75"/>
+<rect x="206" y="314" width="38" height="38" rx="5" fill="#b2a5b7" fill-opacity=".75"/>
+<rect x="253.5" y="315.5" width="35" height="35" rx="5" fill="none" stroke="#6e6878" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="299.5" y="315.5" width="35" height="35" rx="5" fill="none" stroke="#6e6878" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="160" y="360" width="38" height="38" rx="5" fill="#ca7a85"/>
+<rect x="207.5" y="361.5" width="35" height="35" rx="5" fill="none" stroke="#6e6878" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="253.5" y="361.5" width="35" height="35" rx="5" fill="none" stroke="#6e6878" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="298" y="360" width="38" height="38" rx="5" fill="#b2a5b7" fill-opacity=".75"/>
+
+<!-- erro 487: volta do chip para a página com falha -->
+<path d="M600 190 C600 125 330 118 268 172" fill="none" stroke="#ca7a85" stroke-width="4"
+      stroke-dasharray="12 9" marker-end="url(#seta-red)"/>
+<text x="440" y="98" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="21" fill="#ca7a85">ERROR_INVALID_ADDRESS</text>
+
+<!-- setas -->
+<line x1="372" y1="315" x2="462" y2="315" stroke="#6e6878" stroke-width="5" marker-end="url(#seta)"/>
+<line x1="740" y1="315" x2="842" y2="315" stroke="#6e6878" stroke-width="5" marker-end="url(#seta)"/>
+
+<!-- chip xmem -->
+<g stroke="#b2a5b7" stroke-width="5" stroke-linecap="round">
+<line x1="529" y1="193" x2="529" y2="215"/>
+<line x1="529" y1="415" x2="529" y2="437"/>
+<line x1="478" y1="244" x2="500" y2="244"/>
+<line x1="700" y1="244" x2="722" y2="244"/>
+<line x1="557" y1="193" x2="557" y2="215"/>
+<line x1="557" y1="415" x2="557" y2="437"/>
+<line x1="478" y1="272" x2="500" y2="272"/>
+<line x1="700" y1="272" x2="722" y2="272"/>
+<line x1="586" y1="193" x2="586" y2="215"/>
+<line x1="586" y1="415" x2="586" y2="437"/>
+<line x1="478" y1="301" x2="500" y2="301"/>
+<line x1="700" y1="301" x2="722" y2="301"/>
+<line x1="614" y1="193" x2="614" y2="215"/>
+<line x1="614" y1="415" x2="614" y2="437"/>
+<line x1="478" y1="329" x2="500" y2="329"/>
+<line x1="700" y1="329" x2="722" y2="329"/>
+<line x1="643" y1="193" x2="643" y2="215"/>
+<line x1="643" y1="415" x2="643" y2="437"/>
+<line x1="478" y1="358" x2="500" y2="358"/>
+<line x1="700" y1="358" x2="722" y2="358"/>
+<line x1="671" y1="193" x2="671" y2="215"/>
+<line x1="671" y1="415" x2="671" y2="437"/>
+<line x1="478" y1="386" x2="500" y2="386"/>
+<line x1="700" y1="386" x2="722" y2="386"/>
+</g>
+<rect x="500" y="215" width="200" height="200" rx="18" fill="#4a4559" stroke="#b2a5b7" stroke-width="6"/>
+<text x="600.0" y="327.0" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace"
+      font-size="36" font-weight="700" fill="#b2a5b7">xmem</text>
+
+<!-- espaço de endereços -->
+<rect x="885" y="200" width="170" height="62" rx="10" fill="#24222f" stroke="#6e6878" stroke-width="5"/>
+<rect x="885" y="272" width="170" height="80" rx="10" fill="#4a4559" stroke="#b2a5b7" stroke-width="6"/>
+<rect x="885" y="362" width="170" height="68" rx="10" fill="#24222f" stroke="#b2a5b7" stroke-width="6"/>
+<rect x="903" y="380" width="134" height="32" rx="6" fill="none" stroke="#6e6878" stroke-width="4" stroke-dasharray="8 6"/>
+
+<!-- legendas -->
+<g font-family="'DejaVu Sans Mono', monospace" font-size="22" fill="#b2a5b7" letter-spacing="2.5" text-anchor="middle">
+  <text x="248" y="532">PÁGINAS 64 KiB</text>
+  <text x="600.0" y="532">CAMADA</text>
+  <text x="970.0" y="532">ENDEREÇOS</text>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="100%" role="img" aria-labelledby="pf-titulo pf-desc" style="max-width:780px;font-family:inherit">
+<title id="pf-titulo">Páginas físicas do console imitadas com uma section e views no PC</title>
+<desc id="pf-desc">À esquerda, uma section do Windows apoiada no arquivo de paginação, dividida em fatias de 64 KiB numeradas de 0 a 5; cada fatia faz o papel de uma página física do console. À direita, uma reserva do jogo feita como placeholder. Duas views ocupam o lugar do placeholder: a primeira mostra as fatias 0, 1 e 2 em sequência, a segunda mostra as fatias 4 e 5. Uma segunda reserva mostra a fatia 1 de novo, num outro endereço, como o console permite.</desc>
+<style>
+.hdr{fill:var(--secondary,#6c6c6c);font-size:11px;font-weight:700;letter-spacing:.08em}
+.b{fill:var(--primary,#1e1e1e);font-size:15px;font-weight:700}
+.t{fill:var(--primary,#1e1e1e);font-size:13px}
+.s{fill:var(--secondary,#6c6c6c);font-size:12px}
+.box{fill:var(--entry,#fff);stroke:var(--tertiary,#d6d6d6);stroke-width:1.5}
+.hl{fill:var(--accent-soft,#f5f5f5);stroke:var(--accent,#6c6c6c);stroke-width:1.5}
+.dash{fill:none;stroke:var(--secondary,#6c6c6c);stroke-width:1.5;stroke-dasharray:5 4}
+.arr{stroke:var(--secondary,#6c6c6c);stroke-width:1.5;fill:none}
+.head{fill:var(--secondary,#6c6c6c)}
+</style>
+<defs><marker id="seta-pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text x="150" y="14" text-anchor="middle" class="hdr">SECTION (ARQUIVO DE PAGINAÇÃO)</text>
+<text x="560" y="14" text-anchor="middle" class="hdr">RESERVAS DO JOGO</text>
+
+<g>
+<rect class="box" x="60" y="40" width="180" height="36" rx="4"/><text x="150" y="63" text-anchor="middle" class="t">fatia 0</text>
+<rect class="box" x="60" y="80" width="180" height="36" rx="4"/><text x="150" y="103" text-anchor="middle" class="t">fatia 1</text>
+<rect class="box" x="60" y="120" width="180" height="36" rx="4"/><text x="150" y="143" text-anchor="middle" class="t">fatia 2</text>
+<rect class="box" x="60" y="160" width="180" height="36" rx="4"/><text x="150" y="183" text-anchor="middle" class="t">fatia 3</text>
+<rect class="box" x="60" y="200" width="180" height="36" rx="4"/><text x="150" y="223" text-anchor="middle" class="t">fatia 4</text>
+<rect class="box" x="60" y="240" width="180" height="36" rx="4"/><text x="150" y="263" text-anchor="middle" class="t">fatia 5</text>
+</g>
+<text x="150" y="304" text-anchor="middle" class="s">cada fatia = uma página física de 64 KiB</text>
+
+<rect class="dash" x="460" y="36" width="200" height="200" rx="8"/>
+<text x="680" y="56" class="s">placeholder</text>
+<rect class="hl" x="470" y="46" width="180" height="108" rx="6"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="560" y="90" class="b">view A</tspan><tspan x="560" y="110" class="t">fatias 0, 1, 2</tspan></text>
+<rect class="hl" x="470" y="160" width="180" height="68" rx="6"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="560" y="186" class="b">view B</tspan><tspan x="560" y="206" class="t">fatias 4, 5</tspan></text>
+
+<rect class="dash" x="460" y="252" width="200" height="56" rx="8"/>
+<rect class="hl" x="470" y="260" width="180" height="40" rx="6"/>
+<text x="560" y="285" text-anchor="middle" class="t">view C: fatia 1 de novo</text>
+
+<path class="arr" d="M242,98 C340,98 380,100 466,100" marker-end="url(#seta-pf)"/>
+<path class="arr" d="M242,238 C340,238 380,194 466,194" marker-end="url(#seta-pf)"/>
+<path class="arr" d="M242,100 C360,120 380,280 466,280" marker-end="url(#seta-pf)"/>
+</svg>

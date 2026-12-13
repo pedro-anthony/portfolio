@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="100%" role="img" aria-labelledby="end-titulo end-desc" style="max-width:780px;font-family:inherit">
+<title id="end-titulo">Onde o Larp coloca cada tipo de memória do jogo no espaço de endereços do PC</title>
+<desc id="end-desc">Uma faixa vertical representa o espaço de endereços do processo. Embaixo, de 0 a 4 GiB, fica a memória de 32 bits, onde o jogo põe seu heap de descritores de 185 MiB, protegida por um colchão de 512 MiB reservado antes de o driver de vídeo carregar. No meio, de 4 GiB a 1 TiB, fica a memória normal do jogo, pedida sem limite explícito. Acima de 1 TiB fica o resto do processo; o jogo só vai até 64 TiB quando pede explicitamente um limite maior, e as estruturas de ray tracing precisam ficar abaixo de 1 TiB.</desc>
+<style>
+.hdr{fill:var(--secondary,#6c6c6c);font-size:11px;font-weight:700;letter-spacing:.08em}
+.b{fill:var(--primary,#1e1e1e);font-size:15px;font-weight:700}
+.t{fill:var(--primary,#1e1e1e);font-size:13px}
+.s{fill:var(--secondary,#6c6c6c);font-size:12px}
+.box{fill:var(--entry,#fff);stroke:var(--tertiary,#d6d6d6);stroke-width:1.5}
+.hl{fill:var(--accent-soft,#f5f5f5);stroke:var(--accent,#6c6c6c);stroke-width:1.5}
+.dash{fill:none;stroke:var(--secondary,#6c6c6c);stroke-width:1.5;stroke-dasharray:5 4}
+.tick{stroke:var(--secondary,#6c6c6c);stroke-width:1.5}
+</style>
+<text x="190" y="14" text-anchor="middle" class="hdr">ESPAÇO DE ENDEREÇOS</text>
+<text x="560" y="14" text-anchor="middle" class="hdr">QUEM MORA ALI</text>
+
+<rect class="box" x="100" y="30" width="180" height="90" rx="8"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="190" y="66" class="b">acima de 1 TiB</tspan><tspan x="190" y="86" class="t">resto do processo</tspan></text>
+
+<rect class="hl" x="100" y="128" width="180" height="150" rx="8"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="190" y="190" class="b">4 GiB até 1 TiB</tspan><tspan x="190" y="210" class="t">memória do jogo</tspan></text>
+
+<rect class="hl" x="100" y="286" width="180" height="110" rx="8"/>
+<rect class="dash" x="112" y="336" width="156" height="48" rx="6"/>
+<text dominant-baseline="middle" text-anchor="middle"><tspan x="190" y="308" class="b">0 até 4 GiB</tspan><tspan x="190" y="352" class="t">colchão de 512 MiB</tspan><tspan x="190" y="370" class="s">reservado, sem commit</tspan></text>
+
+<line class="tick" x1="84" y1="124" x2="100" y2="124"/><text x="78" y="128" text-anchor="end" class="s">2⁴⁰</text>
+<line class="tick" x1="84" y1="282" x2="100" y2="282"/><text x="78" y="286" text-anchor="end" class="s">2³²</text>
+<line class="tick" x1="84" y1="396" x2="100" y2="396"/><text x="78" y="400" text-anchor="end" class="s">0</text>
+
+<text dominant-baseline="middle"><tspan x="320" y="60" class="t">O jogo só sobe até 64 TiB (2⁴⁶) quando o pedido</tspan><tspan x="320" y="80" class="t">traz um limite de bits explícito.</tspan></text>
+
+<text dominant-baseline="middle"><tspan x="320" y="170" class="t">Pedidos sem limite caem aqui, inclusive o heap</tspan><tspan x="320" y="190" class="t">da GPU. O construtor de BVH do ray tracing</tspan><tspan x="320" y="210" class="t">recusa qualquer endereço acima de 1 TiB.</tspan><tspan x="320" y="236" class="s">Começa em 4 GiB de propósito: os pools grandes</tspan><tspan x="320" y="254" class="s">não podem ocupar a faixa de baixo.</tspan></text>
+
+<text dominant-baseline="middle"><tspan x="320" y="310" class="t">Memória "32-bit": o heap de descritores de 185 MiB.</tspan><tspan x="320" y="336" class="t">O colchão é reservado antes do driver de vídeo</tspan><tspan x="320" y="356" class="t">carregar e liberado só se esse pedido falhar.</tspan></text>
+</svg>
