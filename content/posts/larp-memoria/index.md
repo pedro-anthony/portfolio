@@ -16,7 +16,7 @@ No [post sobre recomps, decomps e camadas de compatibilidade](/posts/recompilar-
 
 Entre tudo que o jogo pede ao sistema, a memória é a parte mais traiçoeira. Ela não costuma quebrar com um erro claro na tela. O que ela faz é deixar o jogo lento de um jeito que parece aleatório, com quadros de 100, 300, 900 ms no meio de uma corrida pela cidade, ou fazer o jogo ler um ponteiro nulo dez minutos depois do erro de verdade.
 
-Esse post explica como essas camadas lidam com o endereçamento de memória do console, o que eu tentei no meu fork para resolver o custo dele no Linux e como esse trabalho, que acabou mesclado no LarpCity sem o meu nome, funciona lá hoje.
+Esse post explica como essas camadas lidam com o endereçamento de memória do console, o que eu tentei no meu fork para resolver o custo dele no Linux e como esse trabalho, que acabou entrando no LarpCity, funciona lá hoje.
 
 ## Como o console enxerga a memória
 
@@ -133,7 +133,7 @@ Essa parte ficou atrás de uma chave, desligada por padrão. Quando eu fiz um le
 
 ## Como o LarpCity resolve hoje
 
-O trabalho do meu fork acabou entrando no LarpCity. Ele foi mesclado sem o meu nome, por escolha minha: na época, eu preferi ficar anônimo. O repositório do Victory se perdeu depois, mas as ideias continuam lá, e o LarpCity levou algumas delas mais longe.
+O trabalho do meu fork acabou entrando no LarpCity, e o LarpCity levou algumas dessas ideias mais longe.
 
 ### O pager do jogo não roda mais
 
